@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Project Figure Online Shop</string>
+    <string name="action_setting">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="intro_text">
+        <font color="#000000"> Your Cravings with Figures Our</font>\n
+        <font color="#FF0000">One piece</font>
+         <font color="#000000"> and </font>
+         <font color="#FF7300">Naruto</font>\n
+        </string>
+
+    <string name="intro_subtitle">Browse the best edibles from top seller \nGen personalized recommendations\nEnjoy fast, free shopping</string>
+    <string name="intro_signin">Already have an account? <font color="#007AFF">Sign in</font></string>
+</resources>
